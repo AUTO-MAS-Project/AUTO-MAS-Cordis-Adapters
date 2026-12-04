@@ -18,6 +18,8 @@
 - `maa-updates`
 - `maafw-projects`
 
+[游戏适配器与上游配置](docs/game-adapters.md)
+
 ## 开发与打包
 
 使用 Node.js 24 或更高版本及 Yarn 4。在仓库根目录执行以下命令，生成各插件的 JavaScript、资源及 npm 归档。
